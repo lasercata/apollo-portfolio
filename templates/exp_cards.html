@@ -11,12 +11,6 @@
     {%- for page in pages %}
         <div class="exp-card">
             {% if page.extra?.local_image or page.extra?.remote_image %}
-                {% if page.extra?.link_to %}
-                    {% set linking_to = page.extra.link_to %}
-                {% elif page.content %}
-                    {% set linking_to = page.permalink | safe %}
-                {% endif %}
-
                 <div class="exp-card-media">
                     {% if page.extra?.local_image %}
                         {% set path = page.extra.local_image %}
@@ -25,25 +19,11 @@
                         {% endif %}
                         {% set image = resize_image(path=path, width=media_width, op="fit_width", format="webp") %}
 
-                        {% if linking_to %}
-                          <a href="{{ linking_to }}">
-                            <img class="exp-card-image" alt="{{ page.title }}" src="{{ image.url }}" />
-                          </a>
-                        {% else %}
-                          <img class="exp-card-image" alt="{{ page.title }}" src="{{ image.url }}" />
-                        {% endif %}
+                        <img class="exp-card-image" alt="{{ page.title }}" src="{{ image.url }}" />
                     {% elif page.extra?.remote_image %}
-                        {% if linking_to %}
-                          <a href="{{ linking_to }}">
-                            <img class="exp-card-image"
-                                 alt="{{ page.title }}"
-                                 src="{{ page.extra.remote_image }}" />
-                          </a>
-                        {% else %}
-                          <img class="exp-card-image"
-                               alt="{{ page.title }}"
-                               src="{{ page.extra.remote_image }}" />
-                        {% endif %}
+                        <img class="exp-card-image"
+                             alt="{{ page.title }}"
+                             src="{{ page.extra.remote_image }}" />
                     {% endif %}
                 </div>
             {% endif %}
