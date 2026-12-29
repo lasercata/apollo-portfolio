@@ -79,6 +79,16 @@
                     </p>
                 {% endif %}
 
+                {% if page.extra?.bullets_description %}
+                    <div>
+                        {% for pt in page.extra.bullets_description %}
+                            <p class="exp-card-tagline exp-card-bullet">
+                                {{ pt }}
+                            </p>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+
                 {% include "partials/card_footer.html" %}
             </div>
         </div>

@@ -14,6 +14,12 @@ card_links = [
   { url = "https://example.com", text = "Example", icon = "globe" },
 ]
 
+bullets_description = [
+    "first point",
+    "second point",
+    "thrid point",
+]
+
 tags = ["rust", "scss", "javascript", "tera"]
 +++
 

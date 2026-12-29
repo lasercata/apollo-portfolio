@@ -101,6 +101,11 @@
     line-height: 1.5;
   }
 
+  &-bullet::before {
+    content: "\2022";
+    margin-right: .5em;
+  }
+
   &-footer {
     display: flex;
     justify-content: space-between;
