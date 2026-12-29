@@ -75,7 +75,7 @@
 
                 {% if page.description %}
                     <p class="exp-card-tagline">
-                        {{ page.description }}
+                        {{ page.description | markdown(inline=true) | safe }}
                     </p>
                 {% endif %}
 
@@ -83,7 +83,7 @@
                     <div>
                         {% for pt in page.extra.bullets_description %}
                             <p class="exp-card-tagline exp-card-bullet">
-                                {{ pt }}
+                                {{ pt | markdown(inline=true) | safe }}
                             </p>
                         {% endfor %}
                     </div>

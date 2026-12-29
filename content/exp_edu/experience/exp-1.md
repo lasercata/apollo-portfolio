@@ -1,6 +1,6 @@
 +++
 title = "Engineer"
-description = "Worked on ..."
+description = "Worked **on** ..."
 weight = 1
 
 [extra]
@@ -15,9 +15,9 @@ card_links = [
 ]
 
 bullets_description = [
-    "first point",
-    "second point",
-    "thrid point",
+    "First point",
+    "Second point with **markdown** *rendering*!",
+    "Thrid point",
 ]
 
 tags = ["rust", "scss", "javascript", "tera"]

@@ -65,7 +65,7 @@
 
                         {% if page.description %}
                             <p class="card-tagline">
-                                {{ page.description }}
+                                {{ page.description | markdown(inline=true) | safe }}
                             </p>
                         {% endif %}
 
